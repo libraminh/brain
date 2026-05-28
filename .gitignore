@@ -1,0 +1,33 @@
+# Obsidian workspace files (local, không share)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+
+# Obsidian plugins (optional — uncomment nếu muốn share plugin settings)
+# .obsidian/plugins/
+
+# Nhưng vẫn track plugin configs & appearance
+!.obsidian/plugins/
+!.obsidian/appearance.json
+!.obsidian/app.json
+!.obsidian/core-plugins.json
+!.obsidian/community-plugins.json
+!.obsidian/hotkeys.json
+
+# Attachments lớn (optional)
+# _attachments/*.mp4
+# _attachments/*.mov
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+*.swp
+*.swo
+
+# Private notes (thêm vào đây nếu có folder riêng)
+# 50-Areas/finance/
+# 70-People/family-friends/
